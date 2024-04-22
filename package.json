@@ -1,0 +1,15 @@
+{
+    "name": "SFCC ds_console Cartridge",
+    "version": "1.0",
+    "description": "SFCC ds_console Cartridge. Helps to run the SFCC code locally in your browser without uploading code to your Sandbox's code version",
+    "author": "Ivan Melnyk",
+    "type": "module",
+    "scripts": {
+        "sfcc-dts-setup": "sfcc-dts-setup"
+    },
+    "devDependencies": {
+        "sfcc-ci": "^2.11.0",
+        "sfcc-dts": "^0.0.4",
+        "typescript": "^5.4.5"
+    }
+}

@@ -7,13 +7,13 @@
     <link rel="shortcut icon" type="image/x-icon" href="${URLUtils.staticURL('/images/favicon.ico')}" />
     <link rel="stylesheet" href="${URLUtils.staticURL('/css/codemirror.css')}" />
     <link rel="stylesheet" href="${URLUtils.staticURL('/css/midnight.css')}" />
-    <link rel="stylesheet" href="${URLUtils.staticURL('/css/mdn-like.css')}" />
+    <iscomment> <link rel="stylesheet" href="${URLUtils.staticURL('/css/mdn-like.css')}" /> </iscomment>
     <link rel="stylesheet" href="${URLUtils.staticURL('/css/style.css')}" />
     <script src="${URLUtils.staticURL('/lib/codemirror.js')}"></script>
     <script src="${URLUtils.staticURL('/lib/javascript.js')}"></script>
-    <script src="${URLUtils.staticURL('/lib/simple.js')}"></script>
+    <iscomment> <script src="${URLUtils.staticURL('/lib/simple.js')}"></script>
     <script src="${URLUtils.staticURL('/lib/errormode.js')}"></script>
-    <script src="${URLUtils.staticURL('/lib/sfccmode.js')}"></script>
+    <script src="${URLUtils.staticURL('/lib/sfccmode.js')}"></script> </iscomment>
 </head>
 <body>
     <isreplace/>

@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "sfcc-dts"
+      }
+    ],
+    "module": "commonjs",
+    "paths": {
+      "dw/*": [
+        "./node_modules/sfcc-dts/@types/sfcc/dw/*"
+      ],
+      "server": [
+        "./cartridges/modules/server"
+      ],
+      "server/*": [
+        "./cartridges/modules/server/*"
+      ],
+      "~/*": [
+        "./cartridges/ds_console/*",
+        "./cartridges/int_facebook/*"
+      ],
+      "ds_console/*": [
+        "./cartridges/ds_console/*"
+      ],
+      "int_facebook/*": [
+        "./cartridges/int_facebook/*"
+      ]
+    }
+  }
+}

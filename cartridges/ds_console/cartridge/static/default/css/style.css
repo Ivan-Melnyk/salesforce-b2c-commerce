@@ -1,0 +1,6 @@
+#error .CodeMirror {
+    height: auto;
+}
+#output .CodeMirror {
+    height: auto;
+}

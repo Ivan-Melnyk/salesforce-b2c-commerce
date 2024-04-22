@@ -17,8 +17,6 @@ RemoteSystemsTempFiles
 # generated parts
 **/guide/*.html
 **/guide/assets
-**/cartridge/static/**/*.js
-**/cartridge/static/**/*.css
 docs/frontend/_book/
 build/
 documentation/jsdoc/
@@ -45,6 +43,7 @@ coverage/
 # other
 sraClientFacingStatistics.json
 
-# dw-api-types
-dw-api-types/
+# sfcc-dts
 cartridges/jsconfig.json
+cartridges/modules/
+@types/
