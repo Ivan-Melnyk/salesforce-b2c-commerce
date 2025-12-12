@@ -1,15 +1,17 @@
 {
-    "name": "SFCC ds_console Cartridge",
-    "version": "1.0",
-    "description": "SFCC ds_console Cartridge. Helps to run the SFCC code locally in your browser without uploading code to your Sandbox's code version",
-    "author": "Ivan Melnyk",
-    "type": "module",
-    "scripts": {
-        "sfcc-dts-setup": "sfcc-dts-setup"
-    },
-    "devDependencies": {
-        "sfcc-ci": "^2.11.0",
-        "sfcc-dts": "^0.0.4",
-        "typescript": "^5.4.5"
-    }
+  "name": "sfcc-ds_console-cartridge",
+  "version": "1.0.1",
+  "description": "SFCC ds_console Cartridge. Helps to run the SFCC code locally in your browser without uploading code to your Sandbox's code version. It uses sfcc-dts to provide type definitions for SFCC objects and methods.",
+  "author": "Ivan Melnyk",
+  "type": "module",
+  "scripts": {
+    "sfcc-dts-setup": "sfcc-dts-setup"
+  },
+  "devDependencies": {
+    "sfcc-dts": "^1.x"
+  },
+  "overrides": {
+    "axios": "1.13.2",
+    "xml2js": "0.6.2"
+  }
 }
