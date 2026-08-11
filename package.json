@@ -11,7 +11,7 @@
     "sfcc-dts": "^1.x"
   },
   "overrides": {
-    "axios": "1.13.2",
+    "axios": "1.19.0",
     "xml2js": "0.6.2"
   }
 }
